@@ -1,8 +1,8 @@
-# Welcome to the GitHub-1 Wiki!
+# Welcome to GitHub-1 Wiki
 
-This wiki demonstrates GitHub's Markdown features and formatting capabilities.
+This wiki shows GitHub Markdown features.
 
-## GitHub Markdown Features
+## Markdown Features
 
 GitHub supports many extras in Markdown that help you reference and link to people. If you ever want to direct a comment at someone, you can prefix their name with an @ symbol: Hey @kneath — love your sweater!
 
@@ -15,106 +15,55 @@ When you include a task list in the first comment of an Issue, you will see a he
 
 And, of course emoji! 🎉 😄 👍
 
-## Quick Links
+## My Project Tasks
 
-- [Home](Home)
-- [Getting Started](Getting-Started)
-- [Markdown Guide](Markdown-Guide)
-- [Frequently Asked Questions](FAQ)
-
-## Sections
-
-### 1. Introduction
-Welcome to our project! This wiki contains comprehensive documentation for the GitHub-1 repository.
-
-### 2. Features
-- ✅ Version control with Git
-- ✅ Collaborative workflows
-- ✅ GitHub Pages integration
-- ✅ Task list support
-- ✅ Emoji support 😊
-
-### 3. Task Lists Examples
-
-**Project Progress:**
-- [x] Setup repository
-- [x] Create README.md
+- [x] Create repository
+- [x] Add README file
 - [x] Enable GitHub Pages
-- [x] Create Wiki documentation
+- [x] Create Wiki
 - [ ] Add collaborators
-- [ ] Create issue templates
-- [ ] Setup CI/CD pipeline
+- [ ] Complete assignment
 
-**Learning Objectives:**
-- [x] Learn Git basics
-- [x] Master GitHub workflow
-- [ ] Explore advanced Git features
-- [ ] Contribute to open source
+## About This Project
 
-### 4. Mentioning People
+This repository is for learning Git and GitHub.
 
-You can mention GitHub users in wiki pages:
-- @YOUR-USERNAME - Repository owner
-- Thanks to @github for this awesome platform!
+### Features
+- Version control
+- Collaboration
+- Documentation
+- GitHub Pages
 
-### 5. Emoji Reference
-
-Here are some commonly used emojis:
-- ✅ `:white_check_mark:` - Completed task
-- ❌ `:x:` - Failed or incomplete
-- 🎉 `:tada:` - Celebration
-- 🚀 `:rocket:` - Launch or deployment
-- 📝 `:memo:` - Documentation
-- 🐛 `:bug:` - Bug report
-- 💡 `:bulb:` - Idea or tip
-- ⚠️ `:warning:` - Warning
-- 🔧 `:wrench:` - Configuration or tools
-
-### 6. Code Examples
-
-Inline code: `git commit -m "message"`
-
-Code block:
+### Code Example
 ```bash
 git clone https://github.com/YOUR-USERNAME/GitHub-1.git
 cd GitHub-1
-git add .
-git commit -m "Update wiki"
-git push origin main
+git status
 ```
 
-### 7. Tables
+### Important Notes
 
-| Feature | Status | Priority |
-|---------|--------|----------|
-| Wiki Setup | ✅ Complete | High |
-| Documentation | 🔄 In Progress | High |
-| Examples | ✅ Complete | Medium |
-| Testing | ⏳ Pending | Low |
+> **Tip:** You can edit wiki pages anytime by clicking the "Edit" button!
 
-### 8. Blockquotes
+> **Note:** Anyone with access can contribute to the wiki.
 
-> **Note:** Wikis are a great way to document your project and share knowledge with collaborators.
+## Emoji You Can Use
 
-> **Tip:** You can edit wiki pages directly on GitHub or clone the wiki repository locally!
+- ✅ `:white_check_mark:` - Done
+- ❌ `:x:` - Not done
+- 🎉 `:tada:` - Celebrate
+- 🚀 `:rocket:` - Launch
+- 📝 `:memo:` - Documentation
+- 🐛 `:bug:` - Bug
 
-## Contributing to This Wiki
+## Quick Table
 
-Anyone with write access to the repository can edit the wiki. To contribute:
-
-1. Navigate to the wiki page you want to edit
-2. Click the **"Edit"** button
-3. Make your changes in Markdown
-4. Add a commit message describing your changes
-5. Click **"Save Page"**
-
-## Additional Resources
-
-- [GitHub Markdown Guide](https://guides.github.com/features/mastering-markdown/)
-- [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
-- [Emoji Cheat Sheet](https://github.com/ikatyang/emoji-cheat-sheet)
+| Task | Status | Date |
+|------|--------|------|
+| Setup repo | ✅ Done | Today |
+| Create wiki | 🔄 In Progress | Today |
+| Add pages | ⏳ Pending | Later |
 
 ---
 
-**Last Updated:** [Current Date]  
-**Maintained by:** @YOUR-USERNAME
+**Created by:** @YOUR-USERNAME
