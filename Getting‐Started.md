@@ -1,47 +1,30 @@
 # Getting Started
 
-## Prerequisites
+## What You Need
 
-Before you begin, ensure you have:
-- [x] Git installed on your computer
-- [x] A GitHub account
-- [x] Basic command line knowledge
-- [ ] A code editor (VS Code, Sublime, etc.)
+- [x] Git installed
+- [x] GitHub account
+- [ ] A code editor
 
-## Installation Steps
-
-### 1. Clone the Repository
+## How to Clone
 ```bash
-git clone https://github.com/YOUR-USERNAME/GitHub-1.git
-cd GitHub-1
+git clone https://github.com/nhutdoan1999/Github-1.git
 ```
 
-### 2. Verify Installation
+## How to Make Changes
+
+1. Edit a file
+2. Save it
+3. Run these commands:
 ```bash
-git status
-git remote -v
+git add .
+git commit -m "My changes"
+git push
 ```
-
-### 3. Make Your First Change
-
-- [ ] Edit a file
-- [ ] Stage changes: `git add .`
-- [ ] Commit: `git commit -m "My first commit"`
-- [ ] Push: `git push origin main`
-
-## Next Steps
-
-After completing the setup:
-1. Read the [Markdown Guide](Markdown-Guide)
-2. Check the [FAQ](FAQ) for common questions
-3. Start contributing!
 
 ## Need Help?
 
-If you run into issues:
-- 📖 Check the [FAQ](FAQ)
-- 🐛 [Open an issue](https://github.com/YOUR-USERNAME/GitHub-1/issues)
-- 💬 Ask in discussions
+Ask your teacher or check [Home](Home) page!
 
 ---
 
