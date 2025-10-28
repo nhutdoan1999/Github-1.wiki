@@ -36,8 +36,8 @@ This repository is for learning Git and GitHub.
 
 ### Code Example
 ```bash
-git clone https://github.com/YOUR-USERNAME/GitHub-1.git
-cd GitHub-1
+git clone https://github.com/nhutdoan1999/Github-1.git
+cd Github-1
 git status
 ```
 
